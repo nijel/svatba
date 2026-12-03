@@ -290,6 +290,20 @@ a:after {
 	padding-bottom: 30px;
 }
 
+#f .footer-license {
+	color: #bdbdbd;
+}
+
+#f .footer-license:hover,
+#f .footer-license:focus {
+	color: #fff;
+}
+
+#f .footer-license:focus {
+	outline: 2px solid currentColor;
+	outline-offset: 3px;
+}
+
 #f i {
 	color: #bdbdbd;
 	font-size: 30px;
